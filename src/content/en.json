@@ -1,0 +1,75 @@
+{
+  "lang": "en",
+  "ogLocale": "en_US",
+  "path": "/en/",
+  "siteName": "Secret Santa Generator",
+  "title": "Secret Santa Generator – Free, Private, No Sign-up",
+  "description": "Run your Secret Santa online in seconds: paste the names and share one private link per person. Free, no sign-up, nothing stored on any server.",
+  "ogAlt": "Santa asking for silence: free, private Secret Santa generator online",
+  "skip": "Skip to the generator",
+  "nav": { "how": "How it works", "privacy": "Privacy", "faq": "FAQ", "switchLabel": "Español", "switchLang": "es", "switchHref": "/" },
+  "h1": "Secret Santa generator",
+  "lead": "Paste the names, draw, and send each person a private link with their secret match. No sign-up, no emails, and nothing stored on any server.",
+  "badges": ["100% free", "No sign-up", "Nothing is stored", "Christmas, birthdays and more"],
+  "form": {
+    "title": "Create your draw",
+    "occasion": "What is the occasion?",
+    "customTitle": "Name of the occasion",
+    "names": "Participants",
+    "namesHint": "One name per line (minimum 3, maximum 100). You can also separate them with commas.",
+    "namesPlaceholder": "Ana&#10;Luis&#10;Paula&#10;Nestor",
+    "pairs": "Pairs who must not match (optional)",
+    "pairsHint": "For example partners or siblings. Type the names above first.",
+    "pairA": "Person 1",
+    "pairB": "Person 2",
+    "pairAdd": "Add pair",
+    "noMutual": "Avoid mutual swaps",
+    "noMutualHint": "If A gives to B, B will not give to A.",
+    "extra": "Details for everyone (optional)",
+    "budget": "Budget",
+    "budgetPh": "E.g. $25",
+    "date": "Exchange date",
+    "datePh": "E.g. December 24",
+    "message": "Message",
+    "messagePh": "E.g. Something thoughtful, no overspending",
+    "submit": "Draw and create links"
+  },
+  "result": {
+    "title": "Your links are ready",
+    "notice": "Send each person only their own link, privately. Don't paste them in the group chat. This page stores nothing: if you close it, the links can't be recovered.",
+    "redo": "Draw again",
+    "edit": "Edit participants",
+    "redoHint": "Drawing again changes every link."
+  },
+  "how": {
+    "title": "How to run a Secret Santa online in 3 steps",
+    "steps": [
+      { "h": "Type the names", "p": "Put one person per line (minimum 3). If some pairs must not match, mark them." },
+      { "h": "Draw", "p": "The page shuffles the names with your browser's random generator and creates one private link per person. Not even you see on screen who got whom." },
+      { "h": "Share the links", "p": "Send each participant only their own link on WhatsApp or wherever you like. When they open it, they find their match with a little surprise." }
+    ]
+  },
+  "privacy": {
+    "title": "Truly private: the names never leave your browser",
+    "paragraphs": [
+      "There are no accounts, no database and no server that stores your draw. Each person's result travels encrypted inside their own link, in the part after the # symbol, which browsers never send to any server.",
+      "That means anyone holding someone's link can see their match (so each person should receive only their own), and that if you close the page without sending the links, there is no way to recover them.",
+      "We use no cookies or trackers, and the code is open source: you can review it on GitHub."
+    ]
+  },
+  "faq": {
+    "title": "Secret Santa generator FAQ",
+    "items": [
+      { "q": "What is the difference between Secret Santa, Kris Kringle and amigo secreto?", "a": "They are the same game with different names: Secret Santa in the US, Kris Kringle in Australia and New Zealand, and \"amigo secreto\" or \"amigo invisible\" in Spanish-speaking countries. Each person gives a gift to someone else without revealing who they are." },
+      { "q": "How does each person find out who they got?", "a": "They receive a personal link. When they open it and press the button, they see their match's name. Each link works only for its owner and shows nobody else." },
+      { "q": "How many people can take part?", "a": "From 3 to 100 people per draw." },
+      { "q": "Can I stop two people from getting each other?", "a": "Yes. Add the pairs who must not match (partners, siblings, roommates) and turn on \"avoid mutual swaps\" so that if A gives to B, B does not give to A." },
+      { "q": "What if someone loses their link?", "a": "The page stores nothing, so it can't recover it. As long as you keep the tab open you can copy any link again. If you already closed it, you will need to draw again and send everyone new links." },
+      { "q": "Can I organise the draw and take part too?", "a": "Yes. The page never shows who has whom, only the buttons to copy or send each link. Just avoid opening other people's links and the surprise stays intact." },
+      { "q": "Does it work for birthdays, the office or Valentine's Day?", "a": "Yes. Pick the occasion and the design changes. You can also add a budget, a date and a message every person will see." },
+      { "q": "How much does it cost?", "a": "Nothing: it is free, with no ads and no sign-up, and it is open source." }
+    ]
+  },
+  "footer": { "tagline": "Free, cookie-free and open source.", "code": "Code on GitHub" },
+  "noscript": "This tool needs JavaScript to draw and encrypt the links in your browser."
+}

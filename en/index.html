@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secret Santa Generator – Free, Private, No Sign-up</title>
+<meta name="description" content="Run your Secret Santa online in seconds: paste the names and share one private link per person. Free, no sign-up, nothing stored on any server.">
+<link rel="canonical" href="https://secret-santa.vercel.app/en/">
+<link rel="alternate" hreflang="es" href="https://secret-santa.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://secret-santa.vercel.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://secret-santa.vercel.app/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Secret Santa Generator">
+<meta property="og:title" content="Secret Santa Generator – Free, Private, No Sign-up">
+<meta property="og:description" content="Run your Secret Santa online in seconds: paste the names and share one private link per person. Free, no sign-up, nothing stored on any server.">
+<meta property="og:url" content="https://secret-santa.vercel.app/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_LA">
+<meta property="og:image" content="https://secret-santa.vercel.app/assets/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Santa asking for silence: free, private Secret Santa generator online">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Secret Santa Generator – Free, Private, No Sign-up">
+<meta name="twitter:description" content="Run your Secret Santa online in seconds: paste the names and share one private link per person. Free, no sign-up, nothing stored on any server.">
+<meta name="twitter:image" content="https://secret-santa.vercel.app/assets/img/og-en.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#f7f0e4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17130f" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="/assets/fonts/fraunces-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/app.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Secret Santa Generator","url":"https://secret-santa.vercel.app/en/","description":"Run your Secret Santa online in seconds: paste the names and share one private link per person. Free, no sign-up, nothing stored on any server.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between Secret Santa, Kris Kringle and amigo secreto?","acceptedAnswer":{"@type":"Answer","text":"They are the same game with different names: Secret Santa in the US, Kris Kringle in Australia and New Zealand, and \"amigo secreto\" or \"amigo invisible\" in Spanish-speaking countries. Each person gives a gift to someone else without revealing who they are."}},{"@type":"Question","name":"How does each person find out who they got?","acceptedAnswer":{"@type":"Answer","text":"They receive a personal link. When they open it and press the button, they see their match's name. Each link works only for its owner and shows nobody else."}},{"@type":"Question","name":"How many people can take part?","acceptedAnswer":{"@type":"Answer","text":"From 3 to 100 people per draw."}},{"@type":"Question","name":"Can I stop two people from getting each other?","acceptedAnswer":{"@type":"Answer","text":"Yes. Add the pairs who must not match (partners, siblings, roommates) and turn on \"avoid mutual swaps\" so that if A gives to B, B does not give to A."}},{"@type":"Question","name":"What if someone loses their link?","acceptedAnswer":{"@type":"Answer","text":"The page stores nothing, so it can't recover it. As long as you keep the tab open you can copy any link again. If you already closed it, you will need to draw again and send everyone new links."}},{"@type":"Question","name":"Can I organise the draw and take part too?","acceptedAnswer":{"@type":"Answer","text":"Yes. The page never shows who has whom, only the buttons to copy or send each link. Just avoid opening other people's links and the surprise stays intact."}},{"@type":"Question","name":"Does it work for birthdays, the office or Valentine's Day?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pick the occasion and the design changes. You can also add a budget, a date and a message every person will see."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Nothing: it is free, with no ads and no sign-up, and it is open source."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#crear">Skip to the generator</a>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/en/"><svg viewBox="0 0 72 72" aria-hidden="true" focusable="false"><rect x="10" y="28" width="52" height="34" rx="4" fill="#b3261e"/><rect x="6" y="20" width="60" height="12" rx="3" fill="#cf3a30"/><rect x="32" y="20" width="8" height="42" fill="#f1c24f"/><path d="M36 20 C26 6, 12 8, 20 18 C24 22, 32 20, 36 20 Z" fill="#f1c24f"/><path d="M36 20 C46 6, 60 8, 52 18 C48 22, 40 20, 36 20 Z" fill="#e3ad32"/></svg><span>Secret Santa Generator</span></a>
+    <nav class="nav" aria-label="Secret Santa Generator">
+      <a href="#como-funciona">How it works</a>
+      <a href="#privacidad">Privacy</a>
+      <a href="#preguntas">FAQ</a>
+      <a class="lang" href="/" hreflang="es" lang="es">Español</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Secret Santa generator</h1>
+      <p class="lead">Paste the names, draw, and send each person a private link with their secret match. No sign-up, no emails, and nothing stored on any server.</p>
+      <ul class="badges"><li>100% free</li><li>No sign-up</li><li>Nothing is stored</li><li>Christmas, birthdays and more</li></ul>
+    </section>
+
+    <form id="draw-form" class="card" autocomplete="off" novalidate>
+      <h2 id="crear">Create your draw</h2>
+
+      <fieldset>
+        <legend>What is the occasion?</legend>
+        <div class="chips">
+          <input type="radio" name="occasion" id="occ-christmas" value="christmas" checked><label for="occ-christmas">Christmas</label>
+          <input type="radio" name="occasion" id="occ-birthday" value="birthday"><label for="occ-birthday">Birthday</label>
+          <input type="radio" name="occasion" id="occ-valentine" value="valentine"><label for="occ-valentine">Valentine's Day</label>
+          <input type="radio" name="occasion" id="occ-newyear" value="newyear"><label for="occ-newyear">New Year</label>
+          <input type="radio" name="occasion" id="occ-custom" value="custom"><label for="occ-custom">Other occasion</label>
+        </div>
+        <div id="custom-row" hidden>
+          <label class="lbl" for="custom-title">Name of the occasion</label>
+          <input type="text" id="custom-title" maxlength="60">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <label class="lbl" for="names">Participants <span id="count" class="hint" aria-live="polite"></span></label>
+        <textarea id="names" rows="8" spellcheck="false" aria-describedby="names-hint" placeholder="Ana&#10;Luis&#10;Paula&#10;Nestor"></textarea>
+        <p class="hint" id="names-hint">One name per line (minimum 3, maximum 100). You can also separate them with commas.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Pairs who must not match (optional)</legend>
+        <div class="pair-row">
+          <div><label class="lbl" for="pair-a">Person 1</label><select id="pair-a"></select></div>
+          <div><label class="lbl" for="pair-b">Person 2</label><select id="pair-b"></select></div>
+          <button type="button" id="pair-add" class="btn secondary">Add pair</button>
+        </div>
+        <p class="hint">For example partners or siblings. Type the names above first.</p>
+        <ul id="pairs" class="pairs" aria-live="polite"></ul>
+        <div class="check">
+          <input type="checkbox" id="no-mutual" checked>
+          <label for="no-mutual"><strong>Avoid mutual swaps</strong><br><span class="hint">If A gives to B, B will not give to A.</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Details for everyone (optional)</legend>
+        <div class="grid">
+          <div><label class="lbl" for="budget">Budget</label><input type="text" id="budget" maxlength="200" placeholder="E.g. $25"></div>
+          <div><label class="lbl" for="date">Exchange date</label><input type="text" id="date" maxlength="200" placeholder="E.g. December 24"></div>
+          <div class="wide"><label class="lbl" for="message">Message</label><input type="text" id="message" maxlength="200" placeholder="E.g. Something thoughtful, no overspending"></div>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="btn block">Draw and create links</button>
+      <p id="error" class="err" role="alert"></p>
+      <noscript><p class="err">This tool needs JavaScript to draw and encrypt the links in your browser.</p></noscript>
+    </form>
+
+    <section id="result" class="card" hidden aria-labelledby="result-title">
+      <h2 id="result-title" tabindex="-1">Your links are ready</h2>
+      <p class="notice">Send each person only their own link, privately. Don't paste them in the group chat. This page stores nothing: if you close it, the links can't be recovered.</p>
+      <p id="dupes" class="hint" aria-live="polite"></p>
+      <ul id="links" class="links"></ul>
+      <div class="actions">
+        <button type="button" id="redo" class="btn secondary">Draw again</button>
+        <button type="button" id="edit" class="btn secondary">Edit participants</button>
+      </div>
+      <p class="hint">Drawing again changes every link.</p>
+    </section>
+
+    <section id="como-funciona" class="block">
+      <h2>How to run a Secret Santa online in 3 steps</h2>
+      <ol class="steps">
+        <li><h3>Type the names</h3><p>Put one person per line (minimum 3). If some pairs must not match, mark them.</p></li>
+        <li><h3>Draw</h3><p>The page shuffles the names with your browser's random generator and creates one private link per person. Not even you see on screen who got whom.</p></li>
+        <li><h3>Share the links</h3><p>Send each participant only their own link on WhatsApp or wherever you like. When they open it, they find their match with a little surprise.</p></li>
+      </ol>
+    </section>
+
+    <section id="privacidad" class="block">
+      <h2>Truly private: the names never leave your browser</h2>
+      <p>There are no accounts, no database and no server that stores your draw. Each person's result travels encrypted inside their own link, in the part after the # symbol, which browsers never send to any server.</p>
+      <p>That means anyone holding someone's link can see their match (so each person should receive only their own), and that if you close the page without sending the links, there is no way to recover them.</p>
+      <p>We use no cookies or trackers, and the code is open source: you can review it on GitHub.</p>
+    </section>
+
+    <section id="preguntas" class="block">
+      <h2>Secret Santa generator FAQ</h2>
+      <details><summary>What is the difference between Secret Santa, Kris Kringle and amigo secreto?</summary><p>They are the same game with different names: Secret Santa in the US, Kris Kringle in Australia and New Zealand, and &quot;amigo secreto&quot; or &quot;amigo invisible&quot; in Spanish-speaking countries. Each person gives a gift to someone else without revealing who they are.</p></details>
+      <details><summary>How does each person find out who they got?</summary><p>They receive a personal link. When they open it and press the button, they see their match's name. Each link works only for its owner and shows nobody else.</p></details>
+      <details><summary>How many people can take part?</summary><p>From 3 to 100 people per draw.</p></details>
+      <details><summary>Can I stop two people from getting each other?</summary><p>Yes. Add the pairs who must not match (partners, siblings, roommates) and turn on &quot;avoid mutual swaps&quot; so that if A gives to B, B does not give to A.</p></details>
+      <details><summary>What if someone loses their link?</summary><p>The page stores nothing, so it can't recover it. As long as you keep the tab open you can copy any link again. If you already closed it, you will need to draw again and send everyone new links.</p></details>
+      <details><summary>Can I organise the draw and take part too?</summary><p>Yes. The page never shows who has whom, only the buttons to copy or send each link. Just avoid opening other people's links and the surprise stays intact.</p></details>
+      <details><summary>Does it work for birthdays, the office or Valentine's Day?</summary><p>Yes. Pick the occasion and the design changes. You can also add a budget, a date and a message every person will see.</p></details>
+      <details><summary>How much does it cost?</summary><p>Nothing: it is free, with no ads and no sign-up, and it is open source.</p></details>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Secret Santa Generator · Free, cookie-free and open source.</span>
+    <a href="https://github.com/nestorsgarzonc/secret-santa" rel="noopener">Code on GitHub</a>
+  </div>
+</footer>
+<script type="module" src="/assets/js/generator.js"></script>
+</body>
+</html>

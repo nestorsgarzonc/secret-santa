@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "ogLocale": "es_LA",
+  "path": "/",
+  "siteName": "Amigo Secreto Online",
+  "title": "Sorteo de Amigo Secreto Online – Gratis, Privado y Sin Registro",
+  "description": "Haz tu sorteo de amigo secreto online en segundos: pega los nombres y comparte un enlace privado por persona. Gratis, sin registro y sin guardar datos.",
+  "ogAlt": "Santa pidiendo silencio: sorteo de amigo secreto online, gratis y privado",
+  "skip": "Saltar al sorteo",
+  "nav": { "how": "Cómo funciona", "privacy": "Privacidad", "faq": "Preguntas", "switchLabel": "English", "switchLang": "en", "switchHref": "/en/" },
+  "h1": "Sorteo de amigo secreto online",
+  "lead": "Pega los nombres, sortea y envía a cada persona un enlace privado con su amigo secreto. Sin registro, sin correos y sin guardar nada en ningún servidor.",
+  "badges": ["100 % gratis", "Sin registro", "Nada se guarda", "Navidad, cumpleaños y más"],
+  "form": {
+    "title": "Crea tu sorteo",
+    "occasion": "¿Para qué ocasión?",
+    "customTitle": "Nombre de la ocasión",
+    "names": "Participantes",
+    "namesHint": "Un nombre por línea (mínimo 3, máximo 100). También puedes separarlos con comas.",
+    "namesPlaceholder": "Ana&#10;Luis&#10;Paula&#10;Nestor",
+    "pairs": "Parejas que no deben tocarse (opcional)",
+    "pairsHint": "Por ejemplo, novios o hermanos. Primero escribe los nombres arriba.",
+    "pairA": "Persona 1",
+    "pairB": "Persona 2",
+    "pairAdd": "Agregar pareja",
+    "noMutual": "Evitar intercambios mutuos",
+    "noMutualHint": "Si A le regala a B, B no le regalará a A.",
+    "extra": "Detalles para todos (opcional)",
+    "budget": "Presupuesto",
+    "budgetPh": "Ej.: $50.000",
+    "date": "Fecha del intercambio",
+    "datePh": "Ej.: 24 de diciembre",
+    "message": "Mensaje",
+    "messagePh": "Ej.: Un detalle con cariño, sin gastar de más",
+    "submit": "Sortear y crear enlaces"
+  },
+  "result": {
+    "title": "Tus enlaces están listos",
+    "notice": "Envía a cada persona solo su enlace, por privado. No los pegues en el grupo. Esta página no guarda nada: si la cierras, los enlaces no se pueden recuperar.",
+    "redo": "Sortear de nuevo",
+    "edit": "Editar participantes",
+    "redoHint": "Sortear de nuevo cambia todos los enlaces."
+  },
+  "how": {
+    "title": "Cómo hacer un amigo secreto online en 3 pasos",
+    "steps": [
+      { "h": "Escribe los nombres", "p": "Pon una persona por línea (mínimo 3). Si hay parejas que no deben tocarse, márcalas." },
+      { "h": "Sortea", "p": "La página mezcla los nombres con el generador aleatorio de tu navegador y crea un enlace privado por persona. Ni siquiera tú ves en pantalla quién le toca a quién." },
+      { "h": "Comparte los enlaces", "p": "Envía a cada participante solo su enlace por WhatsApp o donde prefieras. Al abrirlo descubre a su amigo secreto con una pequeña sorpresa." }
+    ]
+  },
+  "privacy": {
+    "title": "Privado de verdad: los nombres no salen de tu navegador",
+    "paragraphs": [
+      "No hay cuentas, base de datos ni servidor que guarde tu sorteo. El resultado de cada persona viaja cifrado dentro de su propio enlace, en la parte que sigue al símbolo #, que el navegador nunca envía a ningún servidor.",
+      "Eso significa que quien tenga el enlace de alguien puede ver su amigo secreto (por eso cada persona debe recibir solo el suyo) y que, si cierras la página sin enviar los enlaces, no hay forma de recuperarlos.",
+      "No usamos cookies ni rastreadores, y el código es abierto: puedes revisarlo en GitHub."
+    ]
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre el amigo secreto online",
+    "items": [
+      { "q": "¿Cuál es la diferencia entre amigo secreto, amigo invisible y Secret Santa?", "a": "Es el mismo juego con distintos nombres: en Colombia y gran parte de Latinoamérica se dice «amigo secreto», en España «amigo invisible» y en inglés «Secret Santa». Cada persona le regala a otra sin que se sepa quién es." },
+      { "q": "¿Cómo sabe cada persona a quién le toca?", "a": "Recibe un enlace personal. Al abrirlo y pulsar el botón, ve el nombre de su amigo secreto. Cada enlace funciona solo para su dueño y no muestra a nadie más." },
+      { "q": "¿Cuántas personas pueden participar?", "a": "De 3 a 100 personas por sorteo." },
+      { "q": "¿Puedo evitar que dos personas se toquen entre sí?", "a": "Sí. Agrega las parejas que no deben coincidir (novios, hermanos, compañeros) y activa «evitar intercambios mutuos» para que, si A le regala a B, B no le regale a A." },
+      { "q": "¿Qué pasa si alguien pierde su enlace?", "a": "La página no guarda nada, así que no puede recuperarlo. Mientras no cierres la pestaña puedes volver a copiar cualquier enlace. Si ya la cerraste, tendrás que repetir el sorteo y enviar enlaces nuevos a todos." },
+      { "q": "¿Puedo organizar el sorteo y participar también?", "a": "Sí. La página nunca muestra quién tiene a quién, solo los botones para copiar o enviar cada enlace. Evita abrir los enlaces de los demás y la sorpresa se mantiene." },
+      { "q": "¿Sirve para cumpleaños, la oficina o San Valentín?", "a": "Sí. Elige la ocasión y el diseño cambia. También puedes indicar presupuesto, fecha y un mensaje que verá cada persona." },
+      { "q": "¿Cuánto cuesta?", "a": "Nada: es gratis, sin anuncios ni registro, y de código abierto." }
+    ]
+  },
+  "footer": { "tagline": "Gratis, sin cookies y de código abierto.", "code": "Código en GitHub" },
+  "noscript": "Esta herramienta necesita JavaScript para sortear y cifrar los enlaces en tu navegador."
+}

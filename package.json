@@ -1,0 +1,14 @@
+{
+  "name": "secret-santa",
+  "version": "1.0.0",
+  "description": "Free, private Secret Santa (amigo secreto) generator. No sign-up, no server, nothing stored: matches travel encrypted inside each person's link.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "dev": "npm run build && npx --yes serve -l 3000 ."
+  }
+}
