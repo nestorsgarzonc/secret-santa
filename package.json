@@ -5,10 +5,10 @@
   "type": "module",
   "private": true,
   "license": "MIT",
-  "engines": { "node": ">=20" },
+  "engines": { "node": "22.x" },
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test",
-    "dev": "npm run build && npx --yes serve -l 3000 ."
+    "dev": "npm run build && npx --yes serve -l 3000 public"
   }
 }

@@ -4,13 +4,13 @@
 //   npm run build
 //   SITE_URL=https://your-domain.com npm run build     # sets canonical/OG/sitemap URLs
 //
-// Output (index.html, en/index.html, s/index.html, 404.html, sitemap.xml, robots.txt) is committed,
-// so deploying needs no build step.
+// Output goes to public/ (index.html, en/index.html, s/index.html, 404.html, sitemap.xml, robots.txt).
+// It is committed too, so any static host works even without running the build.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { T } from '../assets/js/i18n.js';
-import { OCCASIONS } from '../assets/js/santa.js';
+import { T } from '../public/assets/js/i18n.js';
+import { OCCASIONS } from '../public/assets/js/santa.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = (process.env.SITE_URL || 'https://secret-santa.vercel.app').replace(/\/+$/, '');
@@ -21,10 +21,10 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 const read = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
 const write = (p, data) => {
-  const f = join(root, p);
+  const f = join(root, 'public', p);
   mkdirSync(dirname(f), { recursive: true });
   writeFileSync(f, data);
-  console.log('wrote', p);
+  console.log('wrote public/' + p);
 };
 
 const GIFT = `<svg viewBox="0 0 72 72" aria-hidden="true" focusable="false"><rect x="10" y="28" width="52" height="34" rx="4" fill="#b3261e"/><rect x="6" y="20" width="60" height="12" rx="3" fill="#cf3a30"/><rect x="32" y="20" width="8" height="42" fill="#f1c24f"/><path d="M36 20 C26 6, 12 8, 20 18 C24 22, 32 20, 36 20 Z" fill="#f1c24f"/><path d="M36 20 C46 6, 60 8, 52 18 C48 22, 40 20, 36 20 Z" fill="#e3ad32"/></svg>`;

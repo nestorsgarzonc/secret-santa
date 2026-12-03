@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { draw, parseNames, seal, open, b64urlEncode, b64urlDecode, randInt } from '../assets/js/santa.js';
+import { draw, parseNames, seal, open, b64urlEncode, b64urlDecode, randInt } from '../public/assets/js/santa.js';
 
 const people = ['Ana', 'Luis', 'Paula', 'Nestor', 'Isabel', 'John', 'Viviana', 'Yesid'];
 

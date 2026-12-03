@@ -29,16 +29,14 @@ A link is `https://your-site/s/#<base64url( 0x01 | key16 | iv12 | AES-GCM(payloa
 ### Vercel (recommended)
 
 1. Go to <https://vercel.com/new> and import this repository.
-2. Framework preset **Other**, leave Build Command empty, Output Directory `.` (the repo root).
-3. Deploy. `vercel.json` already sets clean URLs, trailing slashes and security headers.
-4. Set the real address so canonical, Open Graph and sitemap URLs are correct, then redeploy:
+2. Leave every setting at its default (framework preset **Other**). Vercel runs `npm run build`, which
+   regenerates the pages into `public/`, and serves that folder. `vercel.json` already sets clean URLs,
+   trailing slashes and security headers.
+3. Set your real address so canonical, Open Graph and sitemap URLs are correct: in the project go to
+   **Settings → Environment Variables**, add `SITE_URL` = `https://your-domain.com` (no trailing slash)
+   and redeploy. No commit needed. (Locally: `SITE_URL=https://your-domain.com npm run build`.)
 
-   ```bash
-   SITE_URL=https://your-domain.com npm run build
-   git commit -am "Set site URL" && git push
-   ```
-
-Netlify and Cloudflare Pages work the same way (publish directory `.`). GitHub Pages only works from a
+Netlify and Cloudflare Pages work the same way (publish directory `public`). GitHub Pages only works from a
 domain root (custom domain or `username.github.io`), because the site uses absolute paths like `/assets/…`.
 
 > Vercel's free Hobby plan is for non-commercial use. Check their terms if you add ads or sell anything.
@@ -46,7 +44,7 @@ domain root (custom domain or `username.github.io`), because the site uses absol
 ### SEO checklist after the first deploy
 
 - Add a custom domain (a short, descriptive one such as *amigosecreto…* helps more than a `*.vercel.app` URL).
-- Run the build with `SITE_URL` set to that domain (above) and push.
+- Set `SITE_URL` to that domain (above) and redeploy.
 - Add the site in [Google Search Console](https://search.google.com/search-console) and Bing Webmaster
   Tools, and submit `https://your-domain.com/sitemap.xml`.
 - Already included: unique titles/descriptions per language, canonical + `hreflang` (es / en / x-default),
@@ -58,18 +56,18 @@ domain root (custom domain or `username.github.io`), because the site uses absol
 
 ```bash
 npm test          # unit tests for the draw and the sealed links (node:test, no dependencies)
-npm run build     # regenerates index.html, en/index.html, s/index.html, 404.html, sitemap.xml, robots.txt
+npm run build     # regenerates public/index.html, en/index.html, s/index.html, 404.html, sitemap.xml, robots.txt
 npm run dev       # build + local static server on http://localhost:3000
 ```
 
-The generated HTML is committed so deployment needs no build step. **Edit `src/` and `scripts/`, not the
-generated files.**
+The generated HTML in `public/` is committed so any static host works without a build. **Edit `src/` and
+`scripts/`, not the generated pages.**
 
 ```
-assets/js/santa.js     draw, exclusions, no-mutual rule, seal/open links (pure, tested)
-assets/js/generator.js organizer UI
-assets/js/reveal.js    reveal page
-assets/js/i18n.js      runtime strings (es/en)
+public/assets/js/santa.js     draw, exclusions, no-mutual rule, seal/open links (pure, tested)
+public/assets/js/generator.js organizer UI
+public/assets/js/reveal.js    reveal page
+public/assets/js/i18n.js      runtime strings (es/en)
 src/content/*.json     landing copy per language (SEO text, FAQ)
 scripts/build.mjs      renders pages, sitemap, robots
 vercel.json            headers (CSP, robots, caching), clean URLs
@@ -77,9 +75,9 @@ vercel.json            headers (CSP, robots, caching), clean URLs
 
 ### Adding a language
 
-Add `src/content/<lang>.json`, add its runtime strings to `assets/js/i18n.js`, add the language to
-`LANGS` in `assets/js/santa.js`, and render it in `scripts/build.mjs` (plus its `hreflang`/sitemap entry).
+Add `src/content/<lang>.json`, add its runtime strings to `public/assets/js/i18n.js`, add the language to
+`LANGS` in `public/assets/js/santa.js`, and render it in `scripts/build.mjs` (plus its `hreflang`/sitemap entry).
 
 ## License
 
-MIT. Fraunces font is licensed under the SIL Open Font License (see `assets/fonts/`).
+MIT. Fraunces font is licensed under the SIL Open Font License (see `public/assets/fonts/`).
